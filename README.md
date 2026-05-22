@@ -1,0 +1,2 @@
+# Babua
+Print(123)
